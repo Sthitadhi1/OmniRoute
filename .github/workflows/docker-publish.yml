@@ -163,6 +163,7 @@ jobs:
           cache-from: type=gha,scope=docker-${{ matrix.arch }}
           cache-to: type=gha,scope=docker-${{ matrix.arch }},mode=max
           no-cache: false
+          provenance: false
         env:
           DOCKER_BUILDKIT_INLINE_CACHE: 1
 
@@ -180,6 +181,7 @@ jobs:
           cache-from: type=gha,scope=docker-web-${{ matrix.arch }}
           cache-to: type=gha,scope=docker-web-${{ matrix.arch }},mode=max
           no-cache: false
+          provenance: false
         env:
           DOCKER_BUILDKIT_INLINE_CACHE: 1
 
